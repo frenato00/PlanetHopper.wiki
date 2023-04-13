@@ -15,6 +15,8 @@ In a certain sunny day, Joe Weak went to an amusement park with his trustworthy 
 
 ## Game Engine
 
+## Art Assets
+
 ## Concept Art
 
 ## Resource Plan
