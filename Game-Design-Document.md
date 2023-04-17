@@ -16,8 +16,7 @@ In a certain sunny day, Joe Weak went to an amusement park with his trustworthy 
 ## Game Engine
 
 ## Art Assets
-In the following points, we will disclose the necessary art assets and a brief description of these, being these sorted by area
-
+In the following page, we disclose the needed art assets we will need to develop our game.
 ### 3D Models
 These are the needed 3D Models for our game:
 - **Grappling hook**: This grappling hook will have the form of a plunger and will be equipped in the right hand of the playable character. It can be in the form of a simple plunger or have a more toyish perception. The idea is that, when the player wants to use the grappling hook, the plunger will be launched, and a rope will follow it. It either has the hand holding the plunger or just a floating plunger. We would like to have a form of this plunger glued to a surface so that we could use it to shwo where the grappling hook is stuck.
