@@ -1,5 +1,3 @@
-# Art Assets
-
 In the following points, we will disclose the necessary art assets and a brief description of these, being these sorted by area
 
 ## 3D Models
