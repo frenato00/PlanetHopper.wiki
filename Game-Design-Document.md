@@ -16,7 +16,7 @@ In a certain sunny day, Joe Weak went to an amusement park with his trustworthy 
 ## Game Engine
 
 ## Art Assets
-In [this page], we disclose the needed art assets for our game.
+In [this page](https://github.com/frenato00/PlanetHopper/wiki/Art-Assets), we disclose the needed art assets for our game.
 
 ## Concept Art
 
