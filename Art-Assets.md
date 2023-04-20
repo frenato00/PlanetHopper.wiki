@@ -11,7 +11,7 @@ These are the needed 3D Models for our game:
 - **Dog/ Salazar**: There must be a dog model. It could be either a _Gold Retriever_ or a _Chihuahua_. We would like to have an animation where the dog is roaring and one when he plays on the ground, like laying with the belly up.
 - **Futuristic platform**: A futuristic platform where the user can latch the grappling hook to. This will be moving around the scene.
 
-**Note**: These should be in Low Ploy style.
+**Note**: These should be in Low Poly style.
 
 ## Effects
 There are the needed effects we need:
