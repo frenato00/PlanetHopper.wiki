@@ -1,4 +1,6 @@
-In the following points, we will disclose the necessary art assets and a brief description of these, being these sorted by area
+In the following points, we will disclose the necessary art assets and a brief description of these, sorted by area.
+
+# Graphical requirements
 
 ## 3D Models
 These are the needed 3D Models for our game:
@@ -28,3 +30,11 @@ There are the needed textures we desire:
 ## UI
 There are the needed textures we desire:
 - **Oxygen bar**: The oxygen bar allows our player to know if how long he can stay until he loses all the oxygen and dies. This could be a circular bar or a bar like an oxygen tank.
+
+
+# Sound Requirements
+These are the sound we believe are necessary for our game.
+
+## Ambient
+
+## Actions 
