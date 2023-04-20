@@ -29,6 +29,7 @@ This page is where we will document what are our main functions and how they wor
 
 # Power-up and Collectibles
 - Health
+- Oxygen Bubble
 - Medallions
 
 # Level
