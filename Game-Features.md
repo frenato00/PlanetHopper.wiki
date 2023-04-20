@@ -1,6 +1,10 @@
 This page is where we will document what are our main functions and how they work
 
 # Player
+- Health
+- Oxygen
+- Respawn
+- Movement
 - Jump
 - Grapple
     - Swing
@@ -20,7 +24,6 @@ This page is where we will document what are our main functions and how they wor
 - Switches
    - Perpetual
    - Timed
-- Levers
 - Conveyor Belt
 - Jump Pads
 
