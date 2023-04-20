@@ -1,6 +1,7 @@
 In the following points, we will disclose the necessary art assets and a brief description of these, sorted by area.
 
 # Graphical requirements
+The following are the graphical needs of our game
 
 ## 3D Models
 These are the needed 3D Models for our game:
