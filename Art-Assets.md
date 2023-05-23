@@ -37,5 +37,32 @@ There are the needed textures we desire:
 These are the sound we believe are necessary for our game.
 
 ## Ambient
+- Engaging soundtrack to represent the parkour focus of the game (could either be an electronic mix)
+- Menu soundtrack that could be a soft melody in the space. The focus of the game is exploration/fast-paced parkour
+- Enemy alien default sound
 
 ## Actions 
+- Weapons
+  - Shooting a gun (energy gun)
+  - Bullet hitting an object (not enemy)
+  - Bullet hitting an enemy
+  - Shooting a grappling hook
+  - Hook getting stuck in the surface
+  - Hooking getting released
+- Player controls
+  - Jumping
+  - Hit the ground
+  - Walking
+  - Running
+- Enemy
+  - Floating
+  - Shooting energy weapon
+  - Death
+- Collectibles
+  - Picking up Coin, Health, Oxygen
+- Game Loop
+  - Dying by losing oxygen (suffocating)
+  - Dying by enemy action (scream)
+  - Starting level
+  - Ending level
+  - Button clicking 
