@@ -1,10 +1,18 @@
 # PlanetHopper Game Design Document
 
 ## Story
-In a certain sunny day, Joe Weak went to an amusement park with his trustworthy companion dog Salazar. He started playing his favorite game of the bunch: the shooting gallery. This particular gallery had cute aliens as targets. As he plays and hits some aliens, the dog is amused and Joe pets him constantly. However, in an unexpected turn of events, one of targets starts growing and becomes a full fledged UFO and starts hovering. The UFO abducts Salazar and was about to runaway when Joe picks-up a plunger lying by the gallery and grapples onto the spaceship.       
+In a certain sunny day, Joe Weak went to for a walk with his trustworthy companion dog Salazar when, in an unexpected turn of events, a full fledged UFO abducts Salazar. Joe maages to use his grappling hook to grab onto the spaceship and follow the aliens into hyperspace. Will he be able to recover his beloved dog?
 
 ## Game Interface
-The game is played from the first person perspective and, as such, the predominant UI element is the target used to aim both the weapon and the grappling hook. The player's health is also displayed.
+
+### Main menu
+
+The main menu consists of a 3d environment with buttons that can be shot at to select and start the desired level.
+Levels are unlocked as the player progresses through the game.
+
+### In Game
+
+The game is played from the first person perspective and, as such, the predominant UI element is the crosshair used to aim both the weapon and the grappling hook. The player's health is displayed on the top left and stats of collected coins and ellapsed time on the top right.
 
 ## Character Abilities and Items
 The character is able to quickly run and jump between platforms in a fast paced gameplay loop. His main items are the gun and the grappling hook. The gun can be fired to damage enemies in long range combat. Shots might be charged to deal more damage. The grappling hook can be a powerful mean of transport to complement the platforming. Depending on where the hook lands the player might slide to that place or use the cord to swing to their objective. 
@@ -22,7 +30,7 @@ This level starts on Earth in the amusement park's shooting gallery. Unlike futu
 The UFO reaches a very technologic advanced looking area where it gets incorporated in a bigger shape, almost like a bigger version of itself. The boss looks giant in relation to Joe, so the player has to essentially climb up the big UFO swinging using the grapple, and performing some jumps until it reaches the top part of the ship, where the weak spot is located. Meanwhile several enemies spawn from the ship. With each hit the ship becomes more destroyed making the platforming harder for our hero. With the ship mostly wrecked the original UFO detaches from it, but turns out the UFO itself is damage and allows now the player to swing from it. This triggers a final phase of the fight, where the player has to do some tricky swing movements to avoid bullets from the UFO while hitting it with shots of their own, until the final victory.
 
 ## Game Engine
-The game is made in Unity.
+The game is made with Unity.
 
 ## Art Assets
 In [this page](https://github.com/frenato00/PlanetHopper/wiki/Art-Assets), we disclose the needed art assets for our game.
