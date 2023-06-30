@@ -5,6 +5,8 @@ In a certain sunny day, Joe Weak went to for a walk with his trustworthy compani
 
 ## Game Interface
 
+In this section we will describe the different UI elements that appear in the game and how they are used.
+
 ### Main menu
 
 The main menu consists of a 3d environment with buttons that can be shot at to select and start the desired level.
@@ -77,10 +79,17 @@ In general, the level design and the placement of planets and enemies should enc
 This level starts on Earth in the amusement park's shooting gallery. Unlike future levels, the player doesn't have movement control right away, instead controlling only the pistol's aim and learning this particular aspect of gameplay. After shooting some alien like targets, one of them turns out to be real, abducts Salazar and starts flying away. Joe picks up a plunger and the player understands that they can use the same on-screen target to aim both the plunger/hook and the gun, just has to use different triggers/buttons. The plunger can only hold for so long, so the player is dropped already in a space setting. After that the player just has to go across a simple, enemy free area where he will become familiarized with the movement, platforming and grappling mechanics. In the end, they reach the UFO again and connect the goal of reaching the UFO before the hyperjump happens with the end of a level.
 
 ### Final Boss
-The UFO reaches a very technologic advanced looking area where it gets incorporated in a bigger shape, almost like a bigger version of itself. The boss looks giant in relation to Joe, so the player has to essentially climb up the big UFO swinging using the grapple, and performing some jumps until it reaches the top part of the ship, where the weak spot is located. Meanwhile several enemies spawn from the ship. With each hit the ship becomes more destroyed making the platforming harder for our hero. With the ship mostly wrecked the original UFO detaches from it, but turns out the UFO itself is damage and allows now the player to swing from it. This triggers a final phase of the fight, where the player has to do some tricky swing movements to avoid bullets from the UFO while hitting it with shots of their own, until the final victory.
+Joe Weak finally reached his nemesis, the alien who kidnapped his dog and wants his dog back at any cost. He reaches a circle of 6 planets and behold that in the middle of them, there is a giant alien with a pair of guns. However, the player will notice he has some kind of yellow transparent sphere around him. He must determine what it his, how to disable it and defeat his enemy and its minions while moving around the six planets using the asteroids between them and avoiding all the threats that are thrown at him. 
+
+This was a mere description of the level and the boss fight in order to not contain spoilers for our readers. Now, we will discuss it more in depth and beware of **spoilers**.
+
+
+
 
 ## Game Engine
 The game is made with [Unity](https://unity.com/pt).
+
+![Unity](images/Unity.png)
 
 Unity is one of the most famous Game Engines available to the public. It is a very powerful tool that allows us to create a game with a lot of features in a short amount of time. It also has a lot of documentation and tutorials online, which makes it easier to learn and use.
 
