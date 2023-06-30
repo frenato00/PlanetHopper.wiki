@@ -86,6 +86,25 @@ Joe Weak finally reached his nemesis, the alien who kidnapped his dog and wants 
 
 This was a mere description of the level and the boss fight in order to not contain spoilers for our readers. Now, we will discuss it more in depth and beware of **spoilers**.
 
+<details>
+<summary> <b>Click here for details about the boss battle </b> </summary>
+
+The boss battle is divided into two main phases, the shield phase and the combat phase.
+
+### Shield Phase
+This is the start phase of the boss. The player starts behind one of the planets without vision of the boss and the compass guides the player towards him. When the player sees the boss, he will see a giant alien in the middle of th 6 planets with a yellow sphere and 4 yellow rays thats connect the boss to 4 of the planets. In case the player cannot assume that the yellow sphere is the shield and the rays are generating its power, there is a dialog box that appears and says that the player must destroy the rays to disable the shield. The player must then shoot at the generators in each planet to disable the shield.
+
+This forces the player to go from planet to planet and seek these generators and shoot at them, while avoiding boss attacks and minions. The player must also be careful to not fall into the void between the planets. The player can also use the asteroids between the planets to move around and avoid the boss attacks. The player can also use the grappling hook to move around the planets and asteroids.
+
+### Combat Phase
+When the player destroys all 4 shield generators, the boss' shield will be disabled. At this moment the boss is susceptible to damage and the player must shoot at him. When he reaches a life threshold, he will enable its shield again and will prepare his *Death Ray*. This attack generates energy for the boss, aims at the planet the player is at the moment and will destroy it after 8 seconds taking its atmosphere with it. This makes the player move around the planets and not stick in one and shoot at the boss. Even if the player cannot assume this, a dialog box will appear and say that the player must move around the planets to avoid the *Death Ray*.
+
+He will repeat this process until a planet is left and, after some testing, is possible to move between two non adjacent planets. When the player destroys the boss, the level ends and a win screen appears.
+
+![Boss Fight](images/boss1.png)
+![Boss Fight](images/boss2.png)
+
+</details>
 
 ## Game Engine
 The game is made with [Unity](https://unity.com/pt).
