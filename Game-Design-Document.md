@@ -25,8 +25,43 @@ The menu can be divided into two main components:
 
 The game is played from the first person perspective and, as such, the predominant UI element is the crosshair used to aim both the weapon and the grappling hook. The player's health is displayed on the top left and stats of collected coins and elapsed time on the top right.
 
-![In Game](images/in-game.png)
+![In Game](images/InGame.png)
 
+Let's now describe the different UI elements in more detail:
+- **Hearts**: The player's health is represented by hearts. The player starts with 3 hearts and can lose them by taking damage from enemies. The player can recover health by collecting hearts that are scattered throughout the levels.
+- **Coins**: The player can collect coins that are scattered throughout the levels. These, for now, can only be used as a metric of how well the player is doing at a level in terms of collectibles.
+- **Time**: The player can see the elapsed time since the start of the level. This is used to compare the player's performance with previous attempts at the same level.
+- **Compass**: The compass is used to indicate the direction of the UFO. This is useful to help the player navigate the level and find the UFO. This helps to give the player a sense of direction and a goal to follow.
+- **Crosshair**: The crosshair is used to aim both the weapon and the grappling hook. It is also used to indicate the distance to the object that is being aimed at. The crosshair is also used to indicate the state of the grappling hook.
+- **Grappling Hook**: The grappling hook is used to swing from platform to platform. It is the pistol in the right.
+- **Gun**: The gun is used to shoot at enemies. It is the pistol in the left.
+- **Dialog Box**: The dialog box appears at certain moments in the game to give the player some information about the game. It is used to give the player some context about the story and to give some tips about the game mechanics. To pass to the next dialog box, the player must press *E*.
+
+### Pause Menu
+When the player is in the middle of a level, they can press *Esc* or *P* to pause the game. This will bring up the pause menu.
+
+![Pause Menu](images/pause_menu.png)
+
+They can cruise through the menu with the mouse and select the desired option by clicking on it. The options are:
+- **Resume**: This option will resume the game.
+- **Main Menu**: This option will take the player back to the main menu.
+- **Quit**: This option will quit the game.
+
+They can also use the volume slider to change the master volume of the game. This will be maintained between sessions.
+
+### Win Screen
+When the player finishes a level, they will be presented with a win screen. This screen will show the player's performance in the level and will give them the option to play the next level or to go back to the main menu.
+
+
+![Win Screen](images/win_screen.png)
+
+Here is a description of the different UI elements in the win screen:
+- **Time**: The time it took the player to finish the level.
+- **Coins**: The number of coins the player collected in the level.
+- **Enemies Killed**: The number of enemies the player killed in the level.
+- **Main Menu**: This button will take the player back to the main menu.
+- **Quit**: This button will quit the game.
+- **Next Level**: This button will take the player to the next level. It will not appear if there is any level after the current one.
 
 
 ## Character Abilities and Items
