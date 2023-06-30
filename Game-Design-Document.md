@@ -67,23 +67,24 @@ Here is a description of the different UI elements in the win screen:
 
 
 ## Character Abilities and Items
-The character is able to quickly run and jump between platforms in a fast paced gameplay loop. His main items are the gun and the grappling hook. The gun can be fired to damage enemies in long range combat. Shots might be charged to deal more damage. The grappling hook can be a powerful mean of transport to complement the platforming. Depending on where the hook lands the player might slide to that place or use the cord to swing to their objective.
+The character is able to quickly run, jump and double jump, crouch, and dash, moving between platforms in a fast paced gameplay loop. His main items are the gun and the grappling hook. The gun can be fired to damage enemies in long range combat. The grappling hook can be a powerful means of transport to complement the platforming and also resets the double jump. Depending on where the hook lands the player might slide to that place or pull the cord to be launched to their objective.
 
 ## Game World
-The game mainly takes place in space, among planets and other celestial bodies. Each has their own gravity. Hoping from planet to planet, using every platform they can find along the way, the player has to chase the aliens' UFO before it can do a hyperjump and hook into it while it is charging said hyperjump.
+The game mainly takes place in space, among planets and other celestial bodies. Each has their own gravity. Hoping from planet to planet, using every platform they can find along the way, the player has to find the aliens' spaceship and hook into it to hyperjump to the next level, all the while defeating the many enemies scattered around the level.
 
 ## Game Level Design
-In general, the level design and the placement of planets and enemies should encourage fast movement and good reaction times from the player. In some areas, simple puzzles might appear to shake things up and prevent the player from powering through the level. The game while having a linear structure should offer some branching paths in the levels, rewarding player exploration. Having multiple paths and a focus on improving the time to beat each level will provide replay value to the game.
+In general, the level design and the placement of planets and enemies should encourage fast movement and good reaction times from the player. In some areas, simple challenges might appear to shake things up and prevent the player from powering through the level. The game while having a linear structure rewards some level exploration. Having multiple paths and a focus on improving the time to beat each level, will provide replay value to the game.
 
 ### Tutorial
 After Joe's dog is taken, and Joe hooks onto the mothership to follow them, his grappling hook disconnects from the alien mothership, leaving him on a planet by himself. Here, an unfamiliar voice walks the player through the basic fundamentals of movement, gravity, shooting, and grappling. To progress the level the player will become familiar with these concepts, as to reach the nearest planet a combination of the grappling hook as well as momentum generated from moving is necessary. There are enemies in this next planet, where the player will need to shoot their gun to eliminate them. Here they will also learn about different collectibles and checkpoints. In order to finish the level by reaching the alien ship, the player must make use of all this knowledge, which guarantees they will be prepared to tackle the rest of the game. 
+
+### Second Level
+In this intermediate level, the player will have to traverse an asteroid field without running out of oxygen. To ensure this is possible, there are oxygen tanks placed throughout the asteroid field. This asteroids also encourage moving with only the grapple hook and momentum, in a no-gravity zone. After reaching the next planet and dealing with a couple of enemies the player should encounter a checkpoint. To finally reach the mothership and complete the level, the player will climb a dangerous tunnel filled with enemies, where gravity is working against them.
 
 ### Final Boss
 Joe Weak finally reached his nemesis, the alien who kidnapped his dog and wants his dog back at any cost. He reaches a circle of 6 planets and behold that in the middle of them, there is a giant alien with a pair of guns. However, the player will notice he has some kind of yellow transparent sphere around him. He must determine what it his, how to disable it and defeat his enemy and its minions while moving around the six planets using the asteroids between them and avoiding all the threats that are thrown at him. 
 
 This was a mere description of the level and the boss fight in order to not contain spoilers for our readers. Now, we will discuss it more in depth and beware of **spoilers**.
-
-
 
 
 ## Game Engine
