@@ -131,11 +131,11 @@ Some samples of models and art to be used in the game:
 
 ### Alien Enemy
 
-![](images\alienEnemyCloseUp.png)
+![](images/alienEnemyCloseUp.png)
 
 ### Alien Boss
 
-![](images\bossCloseUp.png)
+![](images/bossCloseUp.png)
 
 ## Resource Plan
 
