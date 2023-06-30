@@ -23,7 +23,11 @@ The menu can be divided into two main components:
 
 ### In Game
 
-The game is played from the first person perspective and, as such, the predominant UI element is the crosshair used to aim both the weapon and the grappling hook. The player's health is displayed on the top left and stats of collected coins and ellapsed time on the top right.
+The game is played from the first person perspective and, as such, the predominant UI element is the crosshair used to aim both the weapon and the grappling hook. The player's health is displayed on the top left and stats of collected coins and elapsed time on the top right.
+
+![In Game](images/in-game.png)
+
+
 
 ## Character Abilities and Items
 The character is able to quickly run and jump between platforms in a fast paced gameplay loop. His main items are the gun and the grappling hook. The gun can be fired to damage enemies in long range combat. Shots might be charged to deal more damage. The grappling hook can be a powerful mean of transport to complement the platforming. Depending on where the hook lands the player might slide to that place or use the cord to swing to their objective.
