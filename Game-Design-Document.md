@@ -98,6 +98,9 @@ When the player destroys all 4 shield generators, the boss' shield will be disab
 
 He will repeat this process until a planet is left and, after some testing, is possible to move between two non adjacent planets. When the player destroys the boss, the level ends and a win screen appears.
 
+![Boss Fight](images/boss1.png)
+![Boss Fight](images/boss2.png)
+
 </details>
 
 
