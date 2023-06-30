@@ -129,6 +129,14 @@ Some samples of models and art to be used in the game:
 
 ![](https://cdn.discordapp.com/attachments/1073204183454453820/1097875329428770837/image.png)
 
+### Alien Enemy
+
+![](images\alienEnemyCloseUp.png)
+
+### Alien Boss
+
+![](images\bossCloseUp.png)
+
 ## Resource Plan
 
 ### Budget
